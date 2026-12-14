@@ -1,0 +1,14 @@
+{
+  "name": "makefun-u-quiet-sparrow-22-9206-the-funniest-exc-20261214-zzqo",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Funniest overslept excuse entry for a make.fun bounty.",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node main.ts"
+  },
+  "license": "MIT"
+}
